@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>P2P Games</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23c97902'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='700' text-anchor='middle' fill='%23fff'%3EP2P%3C/text%3E%3C/svg%3E">
+  <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+  <div id="cursorRing"></div>
+  <div id="cursorDot"></div>
+  <canvas id="bgCanvas"></canvas>
+  <header class="fixed-header">
+    <button class="header-logo" onclick="toggleArea()" aria-label="P2P Games — open menu">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+        <rect width="64" height="64" rx="12" fill="#1a0d00" opacity=".38"/>
+        <rect x="2.5" y="2.5" width="59" height="59" rx="10" fill="none" stroke="#fff" stroke-width="2.5" opacity=".9"/>
+        <text x="32" y="43" font-family="Oxanium,Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#fff">P2P</text>
+      </svg>
+      <span>P2P Games</span>
+    </button>
+    <span class="header-hint">click logo for more</span>
+    <a class="discord-btn" href="https://discord.com/invite/HY47EausrV" target="_blank" rel="noopener" aria-label="Join the P2P Discord">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.369a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.099.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
+      <span>Discord</span>
+    </a>
+  </header>
+  <button onclick="toggleArea()" class="menu-button" aria-label="Open Menu">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 60" width="100%" height="100%">
+      <g fill="none" stroke="#000" stroke-width="6" stroke-linecap="round">
+        <path d="M10 16 H50"/>
+        <path d="M10 30 H50"/>
+        <path d="M10 44 H50"/>
+      </g>
+    </svg>
+  </button>
+  <button id="darkToggle" onclick="toggleDark()" title="Toggle dark mode">🌙</button>
+  <div class="watermark"></div>
+  <div id="hiddenArea">
+    <br><p class="fancy-text">yo wsp guys, the old owner left this project for a new one (gl to him) and i thought i would continue. Yes im vibecoding the updates, idrc and join the new discord - xzdayzx</p>
+    <div id="bgCatalog">
+      <h3>Background Catalog (<span id="bgCount">0</span>)</h3>
+      <div class="bg-grid" id="bgGrid"></div>
+      <div class="bg-controls">
+        <label>Speed <input type="range" id="bgSpeed" min="0.2" max="2.5" step="0.05" value="1"></label>
+        <span style="color:#777;font-size:11px">React Bits backgrounds — live canvas</span>
+      </div>
+    </div>
+    <br><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;">
+      <button class="red-button" onclick="openRandomDuck()">DuckMath - LINKS</button>
+      <button class="red-button" onclick="fetchGame('https://bitbucket.org/p2p-alt-public/p2p-emis/raw/main/GameWebSight')">Open in about:blank cloaked</button>
+      <button class="red-button" onclick="fetchGame('https://bitbucket.org/p2p-alt-public/p2p-emis/raw/main/DATA')">Open in Data Url</button>
+      <button class="red-button" onclick="window.open('https://discord.com/invite/HY47EausrV','_blank')">Discord</button>
+      <button class="red-button" onclick="openRandomLink()">More links!</button>
+      <button class="red-button" onclick="fetchGame('https://bitbucket.org/p2p-alt-public/p2p-emis/raw/main/aidata')">Open ai in Data Url</button>
+      <button class="red-button" onclick="openTally()">Recommendations form</button>
+      <button class="red-button" onclick="(async()=>{const r=await fetch('https://bitbucket.org/p2p-alt-public/p2p-emis/raw/main/chat');const h=await r.text();const w=window.open('about:blank','_blank');w.document.open();w.document.write(h);w.document.close();})()">Open chat</button>
+      <button class="red-button" onclick="(async()=>{const r=await fetch('https://bitbucket.org/p2p-alt-public/p2p-emis/raw/main/gn');const h=await r.text();const w=window.open('about:blank','_blank');w.document.open();w.document.write(h);w.document.close();})()">Open Gn-Math</button>
+      <button class="red-button" onclick="fetchGame('https://bitbucket.org/p2p-alt-public/p2p-emis/raw/main/game')">More games list</button>
+      <button class="red-button" onclick="(async()=>{const r=await fetch('https://bitbucket.org/p2p-alt-public/p2p-emis/raw/main/duckmath');const h=await r.text();const w=window.open('about:blank','_blank');w.document.open();w.document.write(h);w.document.close();})()">Duckmath UNBLOCKABLE</button>
+    </div>
+    <p class="fancy-text">Less blocked discord - only p2p - dont swear pls</p><br>
+    <iframe src="https://e.widgetbot.io/channels/1525241810006311083/1549180278763823164" width="100%" height="300" frameborder="0" style="border:0;"></iframe>
+  </div>
+  <div class="page-content">
+    <section class="hero">
+      <div class="hero-left">
+        <span class="hero-kicker">KANYE SAYS</span>
+        <blockquote class="hero-quote" id="kanyeQuote">Loading quote…</blockquote>
+        <div class="hero-actions">
+          <button class="red-button hero-cta" onclick="loadKanye()">↻ New quote</button>
+          <button class="red-button" onclick="launchMinecraft()">▶ Play Eaglercraft</button>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b id="heroGames">60k+</b><span>games</span></div>
+        <div class="stat"><b>24/7</b><span>unblocked</span></div>
+        <div class="stat"><b>0</b><span>installs</span></div>
+      </div>
+    </section>
+    <section id="popularSection">
+      <div class="pop-head">
+        <h2 class="letter-header">Most Played</h2>
+        <span class="pop-sub" id="popSub">Loading live leaderboard…</span>
+      </div>
+      <div class="pop-grid" id="popularGrid"></div>
+    </section>
+    <p class="fancy-text" style="display:block;margin:0 20px 10px;font-size:15px">Manually added by P2P — hand-picked and hosted directly.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;padding:0 20px;max-width:1200px;margin:0 auto">
+      <button class="red-button" onclick="launchMinecraft()">(26.2 eagler)</button>
+      <button class="red-button" onclick="fetchGame('https://bitbucket.org/p2p-alt-public/p2p-emis/raw/main/deathrun3d')">Deathrun 3D</button>
+      <button class="red-button" onclick="fetchGame('https://bitbucket.org/p2p-alt-public/p2p-emis/raw/main/ai')">AI</button>
+      <button class="red-button" onclick="fetchGame('https://bitbucket.org/p2p-alt-public/p2p-emis/raw/main/tiktok')">Tiktok unblockable</button>
+      <button class="red-button" onclick="fetchGame('https://bitbucket.org/p2p-alt-public/p2p-emis/raw/main/tunuki')">Tanuki Sunset</button>
+      <button class="red-button" onclick="fetchGame('https://bitbucket.org/p2p-alt-public/p2p-emis/raw/main/bitlife')">Bitlife</button>
+      <button class="red-button" onclick="fetchGame('https://bitbucket.org/p2p-alt-public/p2p-emis/raw/main/blockblast')">Blockblast</button>
+      <button class="red-button" onclick="fetchGame('https://bitbucket.org/p2p-alt-public/p2p-emis/raw/main/cookie')">Cookie Clicker</button>
+      <button class="red-button" onclick="fetchGame('https://bitbucket.org/p2p-alt-public/p2p-emis/raw/main/peopleplayground')">People Playground</button>
+      <button class="red-button" onclick="fetchGame('https://bitbucket.org/p2p-alt-public/p2p-emis/raw/main/2048')">2048</button>
+      <button class="red-button" onclick="fetchGame('https://bitbucket.org/p2p-alt-public/p2p-emis/raw/main/radgoll1')">Ragdoll Archers</button>
+      <button class="red-button" onclick="fetchGame('https://bitbucket.org/p2p-alt-public/p2p-emis/raw/main/radgoll2')">Ragdoll Hit</button>
+      <button class="red-button" onclick="fetchGame('https://bitbucket.org/p2p-alt-public/p2p-emis/raw/main/wordle')">Wordle</button>
+      <button class="red-button" onclick="fetchGame('https://bitbucket.org/p2p-alt-public/p2p-emis/raw/main/geometrydash')">Gdweb</button>
+      <button class="red-button" onclick="fetchGame('https://bitbucket.org/p2p-alt-public/p2p-emis/raw/main/sandboxels')">Sandboxels</button>
+      <button class="red-button" onclick="fetchGame('https://bitbucket.org/p2p-alt-public/p2p-emis/raw/main/slope')">Slope</button>
+    </div>
+    <p class="fancy-text" style="display:block;margin:18px 20px 6px;font-size:15px">Game Library — loaded from external libraries (Axiom, Noah's Hub, Nebula CDN, etc. via jsDelivr CDN).</p>
+    <div id="dbSelector">
+      <button class="db-tab" onclick="switchDB('youtube',this)">youtube playables</button>
+      <button class="db-tab active" onclick="switchDB('bubbls',this)">ugs library</button>
+      <button class="db-tab" onclick="switchDB('gnrunner',this)">gn-math</button>
+      <button class="db-tab" onclick="switchDB('duckmath',this)">duckmath</button>
+      <button class="db-tab" onclick="switchDB('movies',this)">Movies</button>
+      <button class="db-tab" onclick="switchDB('gamesapi',this)">GamesAPI</button>
+      <button class="db-tab" onclick="switchDB('eaglercraft',this)">Eaglercraft</button>
+      <button class="db-tab" onclick="switchDB('axiom',this)">Axiom</button>
+      <button class="db-tab" onclick="switchDB('noah',this)">Noah's Hub</button>
+      <button class="db-tab" onclick="switchDB('nebula',this)">Nebula CDN</button>
+      <button class="db-tab" onclick="switchDB('classplay',this)">ClassPlay</button>
+      <button class="db-tab" onclick="switchDB('ubg',this)">Ubg</button>
+      <button class="db-tab" onclick="switchDB('seraph',this)">Seraph</button>
+      <button class="db-tab" onclick="switchDB('elite',this)">Elite Gamez</button>
+      <button class="db-tab" onclick="switchDB('ckv',this)">Chicken Kings Vault</button>
+    </div>
+    <div id="extraSourcePanels" style="display:none">
+      <div class="extra-source-panel active" data-panel="axiom"><input class="extra-source-search" id="extraSearch-axiom" placeholder="Search Axiom games..."><div class="extra-source-loading" id="extraLoading-axiom">Loading...</div><div class="extra-source-grid" id="extraGrid-axiom"></div></div>
+      <div class="extra-source-panel" data-panel="noah"><input class="extra-source-search" id="extraSearch-noah" placeholder="Search Noah's Hub games..."><div class="extra-source-loading" id="extraLoading-noah">Loading...</div><div class="extra-source-grid" id="extraGrid-noah"></div></div>
+      <div class="extra-source-panel" data-panel="nebula"><input class="extra-source-search" id="extraSearch-nebula" placeholder="Search Nebula games..."><div class="extra-source-loading" id="extraLoading-nebula">Loading...</div><div class="extra-source-grid" id="extraGrid-nebula"></div></div>
+      <div class="extra-source-panel" data-panel="classplay"><input class="extra-source-search" id="extraSearch-classplay" placeholder="Search ClassPlay games..."><div class="extra-source-loading" id="extraLoading-classplay">Loading...</div><div class="extra-source-grid" id="extraGrid-classplay"></div></div>
+      <div class="extra-source-panel" data-panel="ubg"><input class="extra-source-search" id="extraSearch-ubg" placeholder="Search Ubg games..."><div class="extra-source-loading" id="extraLoading-ubg">Loading...</div><div class="extra-source-grid" id="extraGrid-ubg"></div></div>
+      <div class="extra-source-panel" data-panel="seraph"><input class="extra-source-search" id="extraSearch-seraph" placeholder="Search Seraph games..."><div class="extra-source-loading" id="extraLoading-seraph">Loading...</div><div class="extra-source-grid" id="extraGrid-seraph"></div></div>
+      <div class="extra-source-panel" data-panel="elite"><input class="extra-source-search" id="extraSearch-elite" placeholder="Search Elite Gamez..."><div class="extra-source-loading" id="extraLoading-elite">Loading...</div><div class="extra-source-grid" id="extraGrid-elite"></div></div>
+      <div class="extra-source-panel" data-panel="ckv"><input class="extra-source-search" id="extraSearch-ckv" placeholder="Search Chicken Kings Vault..."><div class="extra-source-loading" id="extraLoading-ckv">Loading...</div><div class="extra-source-grid" id="extraGrid-ckv"></div></div>
+    </div>
+    <div id="gameSearchWrap"><input type="text" id="gameSearch" placeholder="Search all games..." oninput="filterGames(this.value)"></div>
+    <div id="youtube-container"><div id="youtube-grid"></div></div>
+    <div id="sections-container"></div>
+    <div id="gnrunner-container"><input type="text" id="gnrunnerSearch" placeholder="Search GN math games..." oninput="filterGnRunner(this.value)"><div id="gnrunner-loading" style="display:none">Loading games...</div><div id="gnrunner-grid"></div></div>
+    <div id="duckmath-container"><input type="text" id="duckmathSearch" placeholder="Search duckmath games..." oninput="filterDuckmath(this.value)"><div id="duckmath-loading" style="display:none">Loading games...</div><div id="duckmath-grid"></div></div>
+    <div id="movies-container">
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;align-items:center">
+        <input type="text" id="movieSearch" placeholder="Search movies & shows..." style="flex:1;min-width:220px;max-width:none">
+        <select id="movieType">
+          <option value="all">All (iTunes + TVMaze)</option>
+          <option value="movie">Movies (iTunes)</option>
+          <option value="tv">Shows (TVMaze)</option>
+        </select>
+        <button class="red-button" onclick="searchMovies()">Search</button>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;align-items:center">
+        <input type="text" id="movieId" placeholder="TMDB / IMDb id (tt1234567 or 550) — or just search above" style="flex:1;min-width:220px;max-width:none">
+        <select id="movieIdType">
+          <option value="movie">Movie</option>
+          <option value="tv">TV</option>
+        </select>
+        <input type="number" id="movieSeason" placeholder="S" min="1" value="1" style="width:72px">
+        <input type="number" id="movieEpisode" placeholder="E" min="1" value="1" style="width:72px">
+        <button class="red-button" onclick="playFromId()">Play</button>
+      </div>
+      <div id="movie-status">Search a title or paste a TMDB/IMDb id — playback opens the pee.st embed.</div>
+      <div id="movie-grid"></div>
+    </div>
+    <div id="gamesapi-container">
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;align-items:center">
+        <input type="text" id="gamesapiSearch" placeholder="Search all games (60k+ catalog + GN-Math + Duckmath)..." style="flex:1;min-width:220px;max-width:none">
+        <button class="red-button" onclick="searchGamesAPI()">Search</button>
+      </div>
+      <div style="margin-bottom:10px"><input type="text" id="gamesapiBase" placeholder="Optional GamesAPI base URL (leave blank to use built-in full catalog)" style="max-width:520px"></div>
+      <div id="gamesapi-status">Leave base URL blank to search the full built-in catalog, or enter a GamesAPI URL.</div>
+      <div id="gamesapi-grid"></div>
+    </div>
+    <div id="eaglercraft-container" style="display:none;padding:12px 20px;max-width:1200px;margin:0 auto">
+      <div class="fancy-text" style="display:block;margin-bottom:14px;font-size:14px">Eaglercraft — browser Minecraft. Cloaked opens in an about:blank tab (URL bar stays blank). Direct opens eaglercraft.com normally.</div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px">
+        <button class="red-button" onclick="openEaglerCloak('https://eaglercraft.com/')">Eaglercraft (Cloaked about:blank)</button>
+        <button class="red-button" onclick="fetchGame('https://bitbucket.org/p2p-alt-public/p2p-emis/raw/main/novix2.html')">Eaglercraft (Cloaked Mirror)</button>
+        <button class="red-button" onclick="window.open('https://eaglercraft.com/','_blank')">eaglercraft.com (Direct)</button>
+      </div>
+      <div id="eagler-status" style="margin-top:12px;font-family:'Oxanium',sans-serif;font-size:12px;color:#888"></div>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/searchbut.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/games.js"></script>
+  <script src="app.js?v=4"></script>
+</body>
+</html>
