@@ -1,0 +1,97 @@
+{
+  "axiom": [
+    {"name":"Doom","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/1200.webp","url":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/doom.html"},
+    {"name":"Doom 2","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/ss_05f81f237a6370c3c797af951b42291dc747d199.1920x1080.jpg","url":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/doom2.html"},
+    {"name":"Doom 3","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/doom3box.jpg","url":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/doom3.html"},
+    {"name":"Doom 64","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/doom_64_box.jpg","url":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/doom64.html"},
+    {"name":"Super Mario World","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/super_mario_world_coverart.png","url":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/smw.html"},
+    {"name":"Super Mario Bros","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/super_mario_bros._box.png","url":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/smb.html"},
+    {"name":"Super Mario Bros 2","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/super%20mario%20bros.%202%20(usa)%20(rev%201)-image.png","url":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/smb2.html"},
+    {"name":"Super Mario Bros 3","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/super%20mario%20bros.%203%20(usa)%20(rev%201)-image.png","url":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/smb3.html"},
+    {"name":"Plants vs Zombies","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/plants%2Bvs.%2Bzombies%2B(usa)-image.jpg","url":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/pvz.html"},
+    {"name":"Pac-Man","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/puckman-thumb.jpg","url":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/puckman.html"},
+    {"name":"Ms. Pac-Man","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/mspacman-thumb.png","url":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/mspacman.html"},
+    {"name":"Peggle","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/peggle.png","url":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/peggle.html"},
+    {"name":"Journey","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/journey-image.png","url":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/journey.html"},
+    {"name":"Capuchin","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/capuchinimg.jpg","url":"https://cdn.jsdelivr.net/gh/Onex558/Mathisfunallfiles@main/capuchinsf.html"},
+    {"name":"Cookie Clicker","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/432bf350e866b2544f9a5cd80de83e0c24f4efddfd7811016c4aa33e48c5df7c.avif","url":"https://cdn.jsdelivr.net/gh/Onex558/Mathisfunallfiles@main/cookie-clicker.html"},
+    {"name":"Bitplanes","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/bitplaness.jpg","url":"https://cdn.jsdelivr.net/gh/Onex558/Mathisfunallfiles@main/bitplanesnew.html"}
+  ],
+  "noah": [
+    {"name":"1v1.LOL","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/channels4_profile.jpg","url":"https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/cl1v1lol.html"},
+    {"name":"2048","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/download.png","url":"https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/cl2048.html"},
+    {"name":"2048 Cupcakes","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/download.jpg","url":"https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/cl2048cupcakes.html"},
+    {"name":"Angry Birds","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/angry%20birds.jpg","url":"https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/clangrybirds.html"},
+    {"name":"BitLife","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/images%20(71).jpeg","url":"https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/clbitlife.html"},
+    {"name":"Subway Surfers Berlin","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/subway-surfers-berlin.png","url":"https://cdn.jsdelivr.net/gh/Onex558/Ultimate-games-stash-games-@main/UGS-Files/clsubwaysurfersberlin.html"},
+    {"name":"Baseball Bros","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/baseball_bros.webp","url":"https://cdn.jsdelivr.net/gh/Onex558/Ultimate-games-stash-games-@main/UGS-Files/clbaseballbros.html"},
+    {"name":"Five Nights at Shrek's","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/770ff34d046e6ccd6ee470d9d7b3d55f.jpg","url":"https://cdn.jsdelivr.net/gh/Onex558/Ultimate-games-stash-games-@main/UGS-Files/clfivenightsatshreks.html"},
+    {"name":"Happy Wheels","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/happy-wheels-logo.avif","url":"https://cdn.jsdelivr.net/gh/Onex558/Ultimate-games-stash-games-@main/UGS-Files/clhappywheels.html"},
+    {"name":"Crossy Road","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/images%20(16).jpeg","url":"https://cdn.jsdelivr.net/gh/Onex558/Ultimate-games-stash-games-@main/UGS-Files/clcrossyroad.html"},
+    {"name":"Baldi's Basics","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/baldisbasics_plus.webp","url":"https://cdn.jsdelivr.net/gh/Onex558/Ultimate-games-stash-games-@main/UGS-Files/clbaldisbasics.html"},
+    {"name":"Minecraft PE","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/download%20(3).jpeg","url":"https://cdn.jsdelivr.net/gh/Onex558/Ultimate-games-stash-games-@main/UGS-Files/clminecraftpocketedition.html"}
+  ],
+  "nebula": [
+    {"name":"8 Ball Pool","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/8-Ball-Pool.png.webp","url":"https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/cl8ballpool.html"},
+    {"name":"8 Ball Classic","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/8BallBilliardsClassicTeaser.jpg","url":"https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/cl8ballclassic.html"},
+    {"name":"ADOFAI","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/adofai.jpg","url":"https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/clADOFAI.html"},
+    {"name":"Adventure Capitalist","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/Adventure-Capitalist.webp","url":"https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/clAdventureCapatalist.html"},
+    {"name":"Brawl Stars","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/brawl-stars-game-ft.webp","url":"https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/clBrawlstars.html"},
+    {"name":"CircloO 2","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/CircloO_2.png","url":"https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/clCircloO2.html"},
+    {"name":"Cluster Rush","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/images%20(72).jpeg","url":"https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/clusterrush.html"},
+    {"name":"Retro Bowl","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/unnamed.png","url":"https://cdn.jsdelivr.net/gh/Onex558/Ultimate-games-stash-games-@main/offline/retrobowl.html"},
+    {"name":"Slope","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/images%20(1).png","url":"https://cdn.jsdelivr.net/gh/Onex558/Ultimate-games-stash-games-@main/UGS-Files/clslope.html"}
+  ],
+  "classplay": [
+    {"name":"3 Pandas","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/images.jpg","url":"https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/cl3pandas.html"},
+    {"name":"3 Pandas Brazil","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/pandasinjapna.jpg","url":"https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/cl3pandasbrazil.html"},
+    {"name":"3 Pandas Fantasy","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/3pandasinfanstasy.jpeg","url":"https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/cl3pandasfantasy.html"},
+    {"name":"3 Pandas Japan","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/3pandasinjapan.jpeg","url":"https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/cl3pandasjapan.html"},
+    {"name":"3 Pandas Night","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/panasdss%20night.jpeg","url":"https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/cl3pandasnight.html"},
+    {"name":"3 Slices 2","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/3slicesof2.png","url":"https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/cl3slices2.html"},
+    {"name":"4th and Goal","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/4thandgoal.jpeg","url":"https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/cl4thandgoal.html"},
+    {"name":"Crystal Castles","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/crystal-castles_5.png","url":"https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/clCrystalCastles.html"},
+    {"name":"Dashmetry","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/dashmetry.png","url":"https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/clDashmetry.html"}
+  ],
+  "ubg": [
+    {"name":"FNAF","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/fnaf1_cover.webp","url":"https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/clFNAF.html"},
+    {"name":"FNAF 2","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/five-nights-at-freddys-2-game.jpg","url":"https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/clFNAF2.html"},
+    {"name":"FNAF 3","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/fnaf3_cover.webp","url":"https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/clFNAF3.html"},
+    {"name":"FNAF 4","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/fnaf-4-poster.avif","url":"https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/clFNAF4.html"},
+    {"name":"Run","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/images%20(19).jpeg","url":"https://cdn.jsdelivr.net/gh/Onex558/Ultimate-games-stash-games-@main/UGS-Files/clrun.html"},
+    {"name":"Run 2","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/images%20(20).jpeg","url":"https://cdn.jsdelivr.net/gh/Onex558/Ultimate-games-stash-games-@main/UGS-Files/clrun2.html"},
+    {"name":"Run 3","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/images%20(21).jpeg","url":"https://cdn.jsdelivr.net/gh/Onex558/Ultimate-games-stash-games-@main/UGS-Files/clrun3.html"},
+    {"name":"Stack","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/images%20(25).jpeg","url":"https://cdn.jsdelivr.net/gh/Onex558/Ultimate-games-stash-games-@main/offline/stack.html"},
+    {"name":"Chess","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/images%20(22).jpeg","url":"https://cdn.jsdelivr.net/gh/Onex558/Ultimate-games-stash-games-@main/UGS-Files/clchessclassic.html"}
+  ],
+  "seraph": [
+    {"name":"Mario Party Advance","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/MariopartyGBA.jpg","url":"https://cdn.jsdelivr.net/gh/Onex558/Ultimate-games-stash-games-@main/UGS-Files/clMario%20Party%20Advance.html"},
+    {"name":"Backyard Baseball 10","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/6333099-backyard-baseball-10-nintendo-ds-front-cover.jpg","url":"https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/clbackyardbaseball10.html"},
+    {"name":"Paper Mario DS","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/paper%20mario%20ds.jpg","url":"https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/clPaperMarioDSE.html"},
+    {"name":"Dragon Ball Z Legacy of Goku","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/1200px-Dragon_Ball_Z-_The_Legacy_of_Goku_(us)_cover.jpg","url":"https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/clDragonBallZTheLegacyofGoku.html"},
+    {"name":"Dragon Quest IX","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/Dragon-Quest-IX-Box-art-1280px-50p.webp","url":"https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/clDragonQuestIX.html"},
+    {"name":"FIFA 07","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/fifa%207.jpg","url":"https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/clFIFA07.html"},
+    {"name":"FIFA 10","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/FIFA-10-Cover.avif","url":"https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/clFIFA10.html"},
+    {"name":"FIFA 11","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/Fifa11_Game_Cover.jpg","url":"https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/clFIFA11.html"}
+  ],
+  "elite": [
+    {"name":"Bounty Of One","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/bounty-of-one-button-1696613856511.jpg","url":"https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/clBountyOfOne.html"},
+    {"name":"Cell To Singularity","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/celltosingularity-1673648155490.jpg","url":"https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/clCellToSingularity.html"},
+    {"name":"Chicken CS","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/chicken-cs_16x9-cover.avif","url":"https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/clChickenCS.html"},
+    {"name":"Untitled Goose Game","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/images%20(5).jpeg","url":"https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/cluntitledgoosegame.html"},
+    {"name":"Upgrade Complete","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/images%20(8).jpeg","url":"https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/clupgradecomplete.html"},
+    {"name":"Upgrade Complete 2","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/images%20(7).jpeg","url":"https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/clupgradecomplete2.html"},
+    {"name":"Upslash","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/images%20(9).jpeg","url":"https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/clupslash.html"},
+    {"name":"Vampire Survivors","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/images%20(10).jpeg","url":"https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/clvampiresurvivors.html"}
+  ],
+  "ckv": [
+    {"name":"Minecraft Tower Defense","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/images%20(12).jpeg","url":"https://cdn.jsdelivr.net/gh/Onex558/Ultimate-games-stash-games-@main/UGS-Files/clMINECRAFTTOWERDEFENSE.html"},
+    {"name":"10 Minutes Til Dawn","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/images.png","url":"https://cdn.jsdelivr.net/gh/Onex558/Ultimate-games-stash-games-@main/UGS-Files/cl10minutestildawn.html"},
+    {"name":"Hell Taker","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/images%20(1).webp","url":"https://cdn.jsdelivr.net/gh/Onex558/Ultimate-games-stash-games-@main/UGS-Files/HellTaker.html"},
+    {"name":"Orange Roulette","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/images%20(27).jpeg","url":"https://cdn.jsdelivr.net/gh/Onex558/Ultimate-games-stash-games-@main/UGS-Files/clOrangeRoulette.html"},
+    {"name":"Flushed Away DS","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/ds_flushed_away_p_mvu68a.jpg","url":"https://cdn.jsdelivr.net/gh/Onex558/retro-games-@main/FlushedAway.html"},
+    {"name":"FIFA World Cup 2026","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/image-49.png","url":"https://cdn.jsdelivr.net/gh/Onex558/Mathisfunallfiles@main/worldcup.html"},
+    {"name":"Spaceflight Simulator","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/09dc947ac1fdd31481539b5766a86513.png","url":"https://cdn.jsdelivr.net/gh/Onex558/Mathisfunallfiles@main/Spaceflight%20Simulator.html"},
+    {"name":"Altered Beast","cover":"https://cdn.jsdelivr.net/gh/Onex558/uranium-source-@main/images/altered-beast-3.jpg","url":"https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/clAltered%20Beast.html"}
+  ]
+}
